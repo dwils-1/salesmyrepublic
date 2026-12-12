@@ -138,3 +138,7 @@ color:#555;
 margin-top:12px!important;
 margin-bottom:0!important;
 }
+
+/* SALES MYREPUBLIC ICON SYSTEM - FAQ */
+#faqButton{display:flex;align-items:center;justify-content:center;gap:9px}
+#faqButton .faq-button-icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
